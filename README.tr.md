@@ -40,7 +40,9 @@ Bilgiler büyük bir Garry's Mod roleplay sunucusu yapılırken karşılaşılan
 
 > 6 GB'lık içeriğimi Workshop parçalarına böl. Arkadaşımda eksik çıkacak dosyaları ve içinde unuttuğum şifre ya da webhook'u yüklemeden önce bul.
 
-Bunların bazılarını araç doğrudan yapar. Karakter aktarma ve NextBot gibi büyük işlerde Claude rehberleri izler, seninle adım adım ilerler. Tek tuşla olmaz, sonucu oyunda sen kontrol edersin.
+**Bunlar sadece örnek.** Garry's Mod ile ilgili aklına gelen her şeyi yazabilirsin: yapmak istediğin bir şey, çözemediğin bir hata, anlamadığın bir konu ya da sadece bir fikir. Teknik terim bilmen gerekmez, kendi cümlenle anlat. Ekran görüntüsü ya da konsoldaki hatayı eklersen sebep daha çabuk bulunur.
+
+Bazı işleri araç doğrudan yapar. Karakter aktarma ve NextBot gibi büyük işlerde Claude rehberleri izler, seninle adım adım ilerler. Tek tuşla olmaz, sonucu oyunda sen kontrol edersin.
 
 ## Kurulum
 

@@ -40,7 +40,9 @@ The skills come from the problems met while building a large Garry's Mod rolepla
 
 > Split my 6 GB of content into Workshop parts. Before I upload, find the files my friends would miss and any password or webhook I left inside.
 
-Some of these the tool does directly. For big jobs, such as a character or a NextBot, Claude follows the guides and works through it with you step by step. It is not one click, and you check the result in game.
+**These are only examples.** Ask anything about Garry's Mod: something you want to make, an error you cannot solve, a topic you do not understand, or just an idea. You do not need the technical terms, use your own words. A screenshot or the error from the console helps to find the cause faster.
+
+Some jobs the tool does directly. For big jobs, such as a character or a NextBot, Claude follows the guides and works through it with you step by step. It is not one click, and you check the result in game.
 
 ## Install
 
