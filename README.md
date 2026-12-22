@@ -16,21 +16,31 @@ The skills come from the problems met while building a large Garry's Mod rolepla
 
 ## Things you can ask
 
-> My playermodel is a red ERROR but the clothes are fine.
+**Import and build**
 
-> My map works for me, my friend sees purple ground. What did I forget to upload?
+> Bring this armoured character from Unreal into GMod. Body, hair and armour as separate parts, no skin poking through, and lighter versions for the distance.
 
-> Hammer++ closes itself while loading my map.
+> I have 30 Mixamo animations. Turn them into one animation pack that works on normal GMod playermodels, and find the hit frames.
 
-> I exported a character from Blender. Scale it, write the QC and compile it.
+> Make a NextBot from this monster model that walks, chases and attacks. Damage should land when the weapon does.
 
-> Put this Mixamo animation on a normal GMod playermodel.
+**Find the cause**
 
-> 40 players and the server lags. Where do we start?
+> I recompiled my map and the buildings look dull. Compare the old and the new BSP: what changed?
 
-> My Helix server hangs at start since I added a plugin.
+> Scan every model in my addon: which will be ERROR, which are inside-out, which textures are missing? Make a backup and repair what you can.
 
-> Is this addon ready for the Workshop? Is there a password or webhook in it?
+> Players stand in mid-air in some places and hit invisible walls in others. Which model has broken collision?
+
+**Performance**
+
+> With 60 players my FPS drops to 20. Measure first, find what costs the most, then fix one thing at a time and show me the difference.
+
+**Release**
+
+> Split my 6 GB of content into Workshop parts. Before I upload, find the files my friends would miss and any password or webhook I left inside.
+
+Some of these the tool does directly. For big jobs, such as a character or a NextBot, Claude follows the guides and works through it with you step by step. It is not one click, and you check the result in game.
 
 ## Install
 

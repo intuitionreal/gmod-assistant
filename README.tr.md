@@ -16,21 +16,31 @@ Bilgiler büyük bir Garry's Mod roleplay sunucusu yapılırken karşılaşılan
 
 ## Neler sorabilirsin?
 
-> Oyuncu modelim kırmızı ERROR ama kıyafetleri düzgün.
+**Aktarma ve yapım**
 
-> Haritam bende düzgün, arkadaşım zemini mor görüyor. Neyi yüklemeyi unuttum?
+> Unreal'dan çıkardığım zırhlı karakteri GMod'a getir. Vücut, saç ve zırh ayrı parça olsun, deri zırhtan taşmasın, uzaktan görünen hafif hâllerini de yap.
 
-> Hammer++ haritamı açarken kapanıyor.
+> Elimde 30 Mixamo animasyonu var. Hepsini normal GMod modellerinde çalışacak tek bir animasyon paketine çevir, vuruş anlarını da çıkar.
 
-> Blender'dan karakter çıkardım. Boyutunu ayarla, QC'sini yaz, derle.
+> Bu canavar modelinden yürüyen, kovalayan ve saldıran bir NextBot yap. Hasar, silahın değdiği anda işlesin.
 
-> Bu Mixamo animasyonunu normal GMod modeline uyarla.
+**Sorun bulma**
 
-> 40 kişi olunca sunucu kasıyor. Nereden başlayalım?
+> Haritamı yeniden derledim, binalar donuk görünüyor. Eski ve yeni BSP'yi karşılaştır, ne değişmiş?
 
-> Eklenti kurduğumdan beri Helix sunucum açılışta takılıyor.
+> Addon'umdaki bütün modelleri tara: ERROR olacakları, ters yüzeyleri ve eksik dokuları listele. Düzeltebildiklerini yedek alıp düzelt.
 
-> Bu addon Workshop'a hazır mı? İçinde şifre ya da webhook kalmış mı?
+> Oyuncular bazı yerlerde havada duruyor, bazı yerlerde görünmez duvara çarpıyor. Hangi modelin çarpışması bozuk?
+
+**Performans**
+
+> 60 oyuncuda FPS 20'ye düşüyor. Önce ölç, en çok yük bindireni bul, sonra tek tek düzeltip farkı göster.
+
+**Yayınlama**
+
+> 6 GB'lık içeriğimi Workshop parçalarına böl. Arkadaşımda eksik çıkacak dosyaları ve içinde unuttuğum şifre ya da webhook'u yüklemeden önce bul.
+
+Bunların bazılarını araç doğrudan yapar. Karakter aktarma ve NextBot gibi büyük işlerde Claude rehberleri izler, seninle adım adım ilerler. Tek tuşla olmaz, sonucu oyunda sen kontrol edersin.
 
 ## Kurulum
 
