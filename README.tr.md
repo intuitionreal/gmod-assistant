@@ -20,7 +20,7 @@ Bilgiler büyük bir Garry's Mod roleplay sunucusu yapılırken karşılaşılan
 
 > Unreal'dan çıkardığım zırhlı karakteri GMod'a getir. Vücut, saç ve zırh ayrı parça olsun, deri zırhtan taşmasın, uzaktan görünen hafif hâllerini de yap.
 
-> Elimde 30 Mixamo animasyonu var. Hepsini normal GMod modellerinde çalışacak tek bir animasyon paketine çevir, vuruş anlarını da çıkar.
+> İnternetten indirdiğim hazır animasyonları normal GMod modellerinde çalıştır. Hepsini tek pakette topla, kılıcın tam değdiği anı da bul.
 
 > Bu canavar modelinden yürüyen, kovalayan ve saldıran bir NextBot yap. Hasar, silahın değdiği anda işlesin.
 

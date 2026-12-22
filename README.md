@@ -20,7 +20,7 @@ The skills come from the problems met while building a large Garry's Mod rolepla
 
 > Bring this armoured character from Unreal into GMod. Body, hair and armour as separate parts, no skin poking through, and lighter versions for the distance.
 
-> I have 30 Mixamo animations. Turn them into one animation pack that works on normal GMod playermodels, and find the hit frames.
+> Make the ready-made animations I downloaded work on normal GMod playermodels. Put them all in one pack and find the exact moment the sword hits.
 
 > Make a NextBot from this monster model that walks, chases and attacks. Damage should land when the weapon does.
 
