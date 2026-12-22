@@ -1,0 +1,25 @@
+{
+  "name": "gmod-assistant",
+  "version": "0.1.0",
+  "description": "Garry's Mod help for Claude Code: import characters, weapons and maps, fix ERROR models and purple textures, Hammer++ crashes, lag, GLua and Helix problems, and prepare addons for the Workshop.",
+  "author": {
+    "name": "gmod-assistant contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "gmod",
+    "garrysmod",
+    "garrys-mod",
+    "source-engine",
+    "hammer",
+    "studiomdl",
+    "mdl",
+    "vtf",
+    "bsp",
+    "vmf",
+    "glua",
+    "helix",
+    "workshop",
+    "blender"
+  ]
+}

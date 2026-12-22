@@ -1,0 +1,14 @@
+{
+  "name": "gmod-assistant",
+  "description": "Help for people who make models, maps, addons and servers for Garry's Mod.",
+  "owner": {
+    "name": "gmod-assistant contributors"
+  },
+  "plugins": [
+    {
+      "name": "gmod-assistant",
+      "source": "./",
+      "description": "Garry's Mod help for Claude Code: import characters, weapons and maps, fix ERROR models and purple textures, Hammer++ crashes, lag, GLua and Helix problems, and prepare addons for the Workshop."
+    }
+  ]
+}
