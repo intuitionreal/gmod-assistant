@@ -41,6 +41,15 @@ In Claude Code:
 /plugin install gmod-assistant@gmod-assistant
 ```
 
+These commands need [Git](https://git-scm.com). On Windows: `winget install Git.Git`, then restart Claude Code.
+
+**Without Git:** Code > Download ZIP, unpack it to a folder you keep, then:
+
+```
+/plugin marketplace add C:\path\to\gmod-assistant-main
+/plugin install gmod-assistant@gmod-assistant
+```
+
 Open a new session and describe your problem. You do not have to name a skill.
 
 Windows is the main target, because the Garry's Mod compilers are Windows programs. If `python` only opens the Microsoft Store, install Python from python.org.

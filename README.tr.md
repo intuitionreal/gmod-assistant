@@ -41,6 +41,15 @@ Claude Code içinde:
 /plugin install gmod-assistant@gmod-assistant
 ```
 
+Bu komutlar için [Git](https://git-scm.com) gerekir. Windows'ta: `winget install Git.Git`, sonra Claude Code'u yeniden başlat.
+
+**Git olmadan:** Code > Download ZIP ile indir, silmeyeceğin bir klasöre çıkar, sonra:
+
+```
+/plugin marketplace add C:\klasor\gmod-assistant-main
+/plugin install gmod-assistant@gmod-assistant
+```
+
 Yeni bir oturum aç ve sorununu yaz. Skill adı söylemen gerekmez.
 
 Garry's Mod derleyicileri Windows programı olduğu için asıl hedef Windows'tur. `python` yazınca Microsoft Store açılıyorsa python.org'dan Python kur.
